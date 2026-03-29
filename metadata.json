@@ -1,0 +1,5 @@
+{
+  "name": "Video Cut Detector",
+  "description": "An application that analyzes a video file to quantitatively detect and extract frames where cuts or scene changes occur by measuring the displacement between frames.",
+  "requestFramePermissions": []
+}
